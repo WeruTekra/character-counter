@@ -1,0 +1,62 @@
+body {
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background: rgb(180, 206, 180);
+
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 2rem;
+    width: 400px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    font-size: 20px;
+    margin: 0 0 0.25rem;
+}
+
+.subtitle {
+    font-size: 13px;
+    color: deeppink;
+    margin: 0 0 1.25rem;
+}
+
+textarea {
+    width: 100%;
+    font-size: 15px;
+    padding: 10px;
+    border: 2px solid black;
+    border-radius: 8px;
+    resize: none;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    outline: none;
+    /* transition: border-color 0.2s; */
+}
+
+.counter-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 8px;
+    /* background-color: brown; */
+}
+
+#warning {
+    font-size: 13px;
+    font-weight: 500;
+    min-height: 18px;
+
+}
+
+#count {
+    font-size: 13px;
+    color: #888;
+}
